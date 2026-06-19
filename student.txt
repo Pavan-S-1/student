@@ -1,0 +1,13 @@
+public class student {
+	public static void main(string[] args){
+		int rollno = 1596;
+		string sname = "pavan";
+		string course = "devops";
+		System.out.println("try hard to get what you want");
+		System.out.println("my name is : " + sname);
+		System.out.println("my course is : " + course);
+		System.out.println("my roll number is : " + rollno);
+		System.out.println("=================");
+		System.out.println("this is the first and student file");
+	}
+}
